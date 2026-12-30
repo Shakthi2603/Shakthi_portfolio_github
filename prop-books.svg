@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 150">
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9d92ff"/><stop offset="1" stop-color="#4a3ddb"/></linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd48a"/><stop offset="1" stop-color="#dc8419"/></linearGradient>
+    <linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6f62f5"/><stop offset="1" stop-color="#2a1b98"/></linearGradient>
+    <linearGradient id="p" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#c9c3ee"/></linearGradient>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4c4586"/><stop offset="1" stop-color="#17123f"/></linearGradient>
+  </defs>
+  <!-- books -->
+  <g>
+    <rect x="12" y="118" width="186" height="30" rx="8" fill="url(#c)"/><path d="M34 123h164v20H34a10 10 0 0 1 0-20z" fill="url(#p)"/><path d="M36 130h162M36 136h162" stroke="#b3abdf" stroke-width="1.2"/>
+    <rect x="26" y="90" width="170" height="28" rx="8" fill="url(#b)"/><path d="M26 95h148a9 9 0 0 1 0 18H26z" fill="url(#p)"/><path d="M26 101h148M26 107h148" stroke="#b3abdf" stroke-width="1.2"/>
+    <rect x="20" y="65" width="160" height="25" rx="7" fill="url(#a)"/><path d="M40 69h140v17H40a8 8 0 0 1 0-17z" fill="url(#p)"/><path d="M42 75h138M42 80h138" stroke="#b3abdf" stroke-width="1.2"/>
+  </g>
+  <!-- cap -->
+  <path d="M62 36v22c0 13 76 13 76 0V36z" fill="#17123f"/><path d="M62 47v11c0 13 76 13 76 0V47c-16 12-60 12-76 0z" fill="#2c2564"/>
+  <path d="M100 2 184 28 100 56 16 28z" fill="url(#t)"/><path d="M16 28 100 56l84-28v5l-84 28L16 33z" fill="#0d0930"/><path d="M100 2 184 28" stroke="#8b83cf" stroke-width="1.5" fill="none"/>
+  <path d="M100 28c26 3 52 5 62 12v26" fill="none" stroke="#ffc56b" stroke-width="3.5" stroke-linecap="round"/><ellipse cx="100" cy="28" rx="6" ry="3.4" fill="#ffc56b"/>
+  <path d="M157 64h10l4 24c-5 3-13 3-18 0z" fill="url(#b)"/><rect x="156" y="61" width="12" height="7" rx="3" fill="#fff0cf"/>
+</svg>
